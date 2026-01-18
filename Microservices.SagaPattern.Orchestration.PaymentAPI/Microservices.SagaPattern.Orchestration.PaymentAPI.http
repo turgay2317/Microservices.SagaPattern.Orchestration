@@ -1,0 +1,6 @@
+@Microservices.SagaPattern.Orchestration.PaymentAPI_HostAddress = http://localhost:5265
+
+GET {{Microservices.SagaPattern.Orchestration.PaymentAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
